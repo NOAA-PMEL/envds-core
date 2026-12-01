@@ -1,2 +1,5 @@
-# envds-core
-ore Python library for the Environmental Data System (envDS) — providing foundational classes, messaging, database, event, DAQ, and sampling primitives.
+pip wheel -e  . -w lib
+
+
+from (pwd)/code/envds:
+pip wheel -e  . -w envds/lib
